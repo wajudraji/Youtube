@@ -1,0 +1,53 @@
+body {
+  background: #121417;
+  color: white;
+  font-family: Arial;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  height: 100vh;
+}
+
+.card {
+  background: #1f2630;
+  padding: 20px;
+  border-radius: 15px;
+  width: 300px;
+  text-align: center;
+}
+
+.ratings button {
+  margin: 5px;
+  padding: 10px;
+  border-radius: 50%;
+  border: none;
+  background: #262f38;
+  color: white;
+  cursor: pointer;
+}
+
+/* Hover effect */
+.ratings button:hover {
+  background: orange !important;
+  color: black;
+} 
+
+/* selected * (clicked) */
+.selected {
+  background: orange !important;
+  color: black;
+}
+
+#submit {
+  margin-top: 15px;
+  width: 100%;
+  padding:10px;
+  background: orange;
+  border: none;
+  border-radius: 20px;
+  cursor: pointer;
+}
+
+.hidden{
+  display: none;
+}
